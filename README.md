@@ -21,6 +21,7 @@ The repos here are mostly coursework covering the fundamentals underneath the fr
 - [CSS_432](https://github.com/barsoomharvy/CSS_432): an HTTP/1.1 server and client, reliable delivery over UDP, and switch/router simulation, all on raw sockets in C++
 - [Sudoku](https://github.com/barsoomharvy/Sudoku): a multithreaded validator in C using 27 parallel threads
 - [Template-list-class](https://github.com/barsoomharvy/Template-list-class): a generic sorted linked list in C++ with unit tests under AddressSanitizer
+- [Financial-firm](https://github.com/barsoomharvy/Financial-firm): a C++ transaction processor using a binary search tree of client accounts and a transaction queue
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/harvybarsoom37/) · AWS Certified Cloud Practitioner
